@@ -1,0 +1,14 @@
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/bin/Debug/net8.0/Nem12SqlConverter
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/bin/Debug/net8.0/Nem12SqlConverter.deps.json
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/bin/Debug/net8.0/Nem12SqlConverter.runtimeconfig.json
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/bin/Debug/net8.0/Nem12SqlConverter.dll
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/bin/Debug/net8.0/Nem12SqlConverter.pdb
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.AssemblyInfoInputs.cache
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.AssemblyInfo.cs
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.csproj.CoreCompileInputs.cache
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.dll
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/refint/Nem12SqlConverter.dll
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.pdb
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/Nem12SqlConverter.genruntimeconfig.cache
+/Users/vandana/Desktop/FloEnergy/Nem12SqlConverter/obj/Debug/net8.0/ref/Nem12SqlConverter.dll
